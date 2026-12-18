@@ -1,0 +1,15 @@
+{
+  "folds": 5,
+  "repeats": 3,
+  "inner_cv": 3,
+  "stack_cv": 5,
+  "n_trees": 200,
+  "swarm": 12,
+  "iters": 20,
+  "objective": "cost",
+  "cost_ratio": 3.0,
+  "log2r_min": 0.0,
+  "log2r_max": 2.0,
+  "r_step": 0.5,
+  "seed": 42
+}
