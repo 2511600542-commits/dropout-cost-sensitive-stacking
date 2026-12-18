@@ -1,6 +1,6 @@
 # Optimasi ambang keputusan berbasis biaya pada stacking ensemble untuk prediksi dini dropout mahasiswa
 
-Kode dan keluaran eksperimen untuk naskah: *[judul final dan tautan paper diisi setelah terbit]*.
+Kode dan keluaran eksperimen untuk naskah: *[masih dalam proses review dan penerbitan]*.
 
 Eksperimen ini membandingkan stacking ensemble (Random Forest + SVM-RBF, meta-learner regresi logistik) dengan bobot kelas dan pemilihan ambang keputusan berbasis biaya kesalahan klasifikasi (FN lebih mahal daripada FP). Ambang dipilih dengan grid atau Particle Swarm Optimization (PSO) dari prediksi *out-of-fold* data latih, tidak pernah dari data uji. Evaluasi memakai CV berulang 5-fold x 3 ulangan (15 fold luar) dan uji t berpasangan terkoreksi Nadeau-Bengio.
 
